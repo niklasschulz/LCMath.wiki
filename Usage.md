@@ -4,7 +4,7 @@
 ```
 
 **Currently the below functions exist**
-```cpp
+```
 lcmath::sqrt()
 lcmath::cbrt()
 lcmath::round()
