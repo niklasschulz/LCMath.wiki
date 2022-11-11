@@ -13,6 +13,8 @@ lcmath::floor()
 lcmath::abs()
 lcmath::max()
 lcmath::min()
+lcmath::sin()
+lcmath::cos()
 ```
 
 **Examples**
@@ -56,3 +58,13 @@ Min
 `std::cout << lcmath::min(72.3, 55.0) << std::endl;`
 Output:
 `55.0`
+
+Sin
+`std::cout << lcmath::sin(12.56, 50) << std::endl;`
+Output:
+`-0.00637057`
+
+Cos
+`std::cout << lcmath::cos(64) << std::endl;`
+Output:
+`0.438371`
